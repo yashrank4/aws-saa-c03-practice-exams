@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yashrank4.github.io/aws-saa-c03-practice-exams/sitemap.xml

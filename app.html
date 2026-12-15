@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice Exams Dashboard | SAA-C03 Practice Exams</title>
+<meta name="description" content="Take 10 full-length AWS SAA-C03 practice exams in Practice or Exam mode and track your readiness by domain.">
+<meta name="robots" content="noindex, follow">
+<link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem('saa-theme')||'light';if(t!=='auto')document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}</script>
+</head>
+<body>
+<header class="top">
+  <button class="brand" id="home" type="button">SAA-C03 <span>Practice Exams</span></button>
+  <div class="row">
+    <a class="homelink" href="index.html">Home</a>
+    <nav id="topnav"></nav>
+    <div class="theme" role="group" aria-label="Theme">
+      <button type="button" data-theme-set="light">Light</button>
+      <button type="button" data-theme-set="dark">Dark</button>
+      <button type="button" data-theme-set="auto">Auto</button>
+    </div>
+  </div>
+</header>
+<main id="app"><p class="muted pad">Loading…</p></main>
+<div id="modal" class="modal" hidden><div class="dialog" role="dialog" aria-modal="true" id="dialog"></div></div>
+<script src="exams/manifest.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
